@@ -1,0 +1,15 @@
+﻿Variable,Descripción
+ID_CAIO,Identificador creado para el reto; no es una variable predictora.
+BAD,Variable objetivo: 1 = incumplimiento/morosidad grave; 0 = no incumplimiento.
+LOAN,Monto solicitado del préstamo.
+MORTDUE,Saldo pendiente de la hipoteca existente.
+VALUE,Valor de la propiedad.
+REASON,"Motivo del préstamo (por ejemplo, consolidación de deuda o mejora del hogar)."
+JOB,Categoría ocupacional del solicitante.
+YOJ,Años en el empleo actual.
+DEROG,Número de reportes crediticios derogatorios importantes.
+DELINQ,Número de líneas de crédito morosas.
+CLAGE,"Antigüedad de la línea de crédito más antigua, normalmente expresada en meses."
+NINQ,Número de consultas crediticias recientes.
+CLNO,Número de líneas de crédito.
+DEBTINC,Relación deuda/ingreso.
